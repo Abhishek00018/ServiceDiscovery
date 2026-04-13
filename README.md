@@ -41,7 +41,7 @@ These settings are correct for a standalone registry server: it does not registe
 ### 2) Run locally
 
 ```bash
-cd /Users/abhisheksharma/IdeaProjects/ServiceDiscovery
+# run from the project root directory
 export SERVER_PORT=8761
 ./mvnw spring-boot:run
 ```
@@ -57,7 +57,7 @@ You should see the Eureka server UI when startup is successful.
 ### 4) Package and run jar
 
 ```bash
-cd /Users/abhisheksharma/IdeaProjects/ServiceDiscovery
+# run from the project root directory
 ./mvnw clean package
 export SERVER_PORT=8761
 java -jar target/ServiceDiscovery-0.0.1-SNAPSHOT.jar
@@ -87,7 +87,7 @@ This project currently includes a basic Spring context-load test:
 Run tests:
 
 ```bash
-cd /Users/abhisheksharma/IdeaProjects/ServiceDiscovery
+# run from the project root directory
 ./mvnw test
 ```
 
